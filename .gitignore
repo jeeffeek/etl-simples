@@ -1,0 +1,5 @@
+# Ignora Ambiente Virtual Python
+venv/
+
+# Ignora arquivos compilados do Python
+__pycache__/
